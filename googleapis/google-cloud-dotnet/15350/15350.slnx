@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="my-binary/my-binary.csproj" />
+  <Project Path="my-library/my-library.csproj" />
+</Solution>
