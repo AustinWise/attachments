@@ -2,6 +2,8 @@
 using System.Text.Json;
 using System.IO;
 using System.Text;
+using System.Collections.Generic;
+using System;
 
 namespace my_library
 {
@@ -16,6 +18,11 @@ namespace my_library
                 ret += i;
             }
             return ret;
+        }
+
+        public static IAsyncEnumerable<int> GetIntsAsync()
+        {
+            throw new NotImplementedException();
         }
     }
 }
