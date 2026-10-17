@@ -20,9 +20,9 @@ namespace my_library
             return ret;
         }
 
-        public static IAsyncEnumerable<int> GetIntsAsync()
+        public static async IAsyncEnumerable<int> GetIntsAsync()
         {
-            throw new NotImplementedException();
+            yield return 1;
         }
     }
 }
